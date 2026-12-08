@@ -42,7 +42,7 @@ I used Generative AI tools, including ChatGPT and Google Gemini, as learning ass
 
 ## Link to the Project Notebooks:<br>
 
-[View All Projects on Google Drive]((https://drive.google.com/drive/folders/1KHa5TgAdhMMMjNv39vvLaQHy3VnQummH?usp=drive_link))<br>
+[View All Projects on Google Drive](https://drive.google.com/drive/folders/1KHa5TgAdhMMMjNv39vvLaQHy3VnQummH?usp=drive_link)<br>
 
 ---
 
